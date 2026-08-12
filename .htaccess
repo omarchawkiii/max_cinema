@@ -1,0 +1,11 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Real static assets physically live in /public - serve them straight from there.
+    RewriteRule ^(.+)\.(css|js|json|png|jpe?g|gif|svg|ico|cur|webp|woff2?|ttf|eot|otf|mp3|mp4|map|txt)$ public/$1.$2 [L]
+
+    # Everything else (actual app routes) goes through the root bridge front controller
+    # so SCRIPT_NAME/REQUEST_URI stay in sync and Laravel's routing/basePath resolve
+    # correctly without "/public" appearing in the URL.
+    RewriteRule ^ index.php [L]
+</IfModule>
