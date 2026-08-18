@@ -25,7 +25,7 @@
 	<!-- prs events list wrapper Start -->
 	<style>
 		.prs_event_list_main_wrapper{ padding:80px 0; }
-		.prs_event_list_main_wrapper .prs_heading_section_wrapper{ margin-bottom:30px; }
+		.prs_event_list_main_wrapper .prs_heading_section_wrapper{ margin:30px; }
 
 		.prs_event_icon_thumb{ display:flex; align-items:center; justify-content:center; background:linear-gradient(120deg, red, #f7931d, #932990); border-radius:14px; color:#fff; flex:0 0 200px; min-height:200px; }
 		.prs_event_icon_thumb i{ font-size:46px; }

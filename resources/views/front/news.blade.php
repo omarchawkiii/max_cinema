@@ -25,7 +25,7 @@
 	<!-- prs news list wrapper Start -->
 	<style>
 		.prs_news_list_main_wrapper{ padding:80px 0; }
-		.prs_news_list_main_wrapper .prs_heading_section_wrapper{ margin-bottom:30px; }
+		.prs_news_list_main_wrapper .prs_heading_section_wrapper{ margin:30px; }
 
 		.prs_news_tag{ display:inline-flex; align-items:center; gap:6px; padding:6px 14px; border-radius:20px; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:14px; }
 		.prs_news_tag.tag_announcement{ background:rgba(247,147,29,0.12); color:#f7931d; }

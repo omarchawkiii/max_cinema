@@ -25,7 +25,7 @@
 	<!-- prs cinemas list wrapper Start -->
 	<style>
 		.prs_cinema_list_main_wrapper{ padding:80px 0; }
-		.prs_cinema_list_main_wrapper .prs_heading_section_wrapper{ margin-bottom:30px; }
+		.prs_cinema_list_main_wrapper .prs_heading_section_wrapper{ margin:30px; }
 
 		.prs_cinema_card{ display:flex; flex-wrap:wrap; background:#fff; border-radius:16px; box-shadow:0 8px 26px rgba(0,0,0,0.08); overflow:hidden; margin-bottom:32px; }
 		.prs_cinema_card_info{ flex:1 1 380px; padding:34px; display:flex; flex-direction:column; }

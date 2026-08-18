@@ -25,7 +25,7 @@
 	<!-- prs movies list wrapper Start -->
 	<style>
 		.prs_movie_list_main_wrapper{ padding:80px 0; }
-		.prs_movie_list_main_wrapper .prs_heading_section_wrapper{ margin-bottom:30px; }
+		.prs_movie_list_main_wrapper .prs_heading_section_wrapper{ margin:30px; }
 		.prs_movie_tabs_wrapper{ margin-bottom:35px; }
 		.prs_movie_tabs_wrapper ul.nav-tabs{ border-bottom:none; display:inline-flex; gap:12px; background:#f5f5f7; padding:8px; border-radius:40px; }
 		.prs_movie_tabs_wrapper ul.nav-tabs>li{ float:none; margin:0 !important; }
