@@ -35,7 +35,7 @@
 			</div>
 			<div class="prs_navi_left_main_wrapper">
 				<div class="prs_logo_main_wrapper">
-					<a href="index.html">
+					<a href="{{ route('home') }}">
 						<img src="{{ asset('front/images/header/logo.png') }}" alt="logo" />
 					</a>
 				</div>
@@ -51,13 +51,17 @@
 							<ul class="dl-menu">
 								<li class="parent"><a href="{{ route('home') }}">Home</a>
 								</li>
-                                <li class="parent"><a href="{{ route('about') }}">about</a>
+								<li class="parent"><a href="{{ route('movies') }}">Movies</a>
 								</li>
 								<li class="parent megamenu"><a href="{{ route('showtime') }}">Showtime</a>
 								</li>
-								<li class="parent"><a href="{{ route('seat-booking') }}">Seat Booking</a>
+								<li class="parent"><a href="{{ route('news') }}">News</a>
 								</li>
-								<li class="parent"><a href="{{ route('contact') }}">contact</a>
+								<li class="parent"><a href="{{ route('events') }}">Events</a>
+								</li>
+								<li class="parent"><a href="{{ route('cinemas') }}">Cinemas</a>
+								</li>
+								<li class="parent"><a href="{{ route('contact') }}">Contact Us</a>
 								</li>
 							</ul>
 						</div>
@@ -69,7 +73,10 @@
 
 				<div class="prs_top_login_btn_wrapper">
 					<a href="#" class="mc_signup_btn" data-toggle="modal" data-target="#myModal">
-						<i class="fa fa-user"></i> <span>Sign Up</span>
+						<i class="fa fa-user"></i> <span>Login</span>
+					</a>
+					<a href="#" class="mc_signup_btn" data-toggle="modal" data-target="#myModa3">
+						<i class="fa fa-user-plus"></i> <span>Register</span>
 					</a>
 				</div>
 

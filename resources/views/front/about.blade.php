@@ -12,7 +12,7 @@
 					<div class="prs_title_heading_wrapper">
 						<h2>about us</h2>
 						<ul>
-							<li><a href="#">Home</a>
+							<li><a href="{{ route('home') }}">Home</a>
 							</li>
 							<li>&nbsp;&nbsp; >&nbsp;&nbsp; About us</li>
 						</ul>
@@ -82,186 +82,6 @@
 		</div>
 	</div>
 	<!-- prs about presenter wrapper End -->
-	<!-- prs videos&photos slider Start -->
-	<div class="prs_vp_main_section_wrapper prs_about_vp_main_section_wrapper">
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
-					<div class="prs_heading_section_wrapper">
-						<h2>Video & photos</h2>
-					</div>
-				</div>
-				<div class="prs_vp_main_slider_wrapper">
-					<div class="prs_vp_left_slidebar_wrapper">
-						<div class="wrap-album-slider">
-							<ul class="prs_vp_left_slider">
-								<li class="album-slider__item prs_vp_hover_overlay">
-									<figure class="album">
-										<div class="prs_vp_img_overlay">
-											<img src="{{ asset('front/images/content/vp1.jpg') }}" alt="vp_img"> <a
-												href="{{ asset('front/images/content/vp1.jpg') }}" class="venobox info"
-												data-title="PORTFOLIO TITTLE" data-gall="gall12"><i
-													class="fa fa-search"></i></a>
-										</div>
-									</figure>
-									<!-- End album -->
-								</li>
-								<li class="album-slider__item prs_vp_hover_overlay">
-									<figure class="album">
-										<div class="prs_vp_img_overlay">
-											<img src="{{ asset('front/images/content/vp2.jpg') }}" alt="vp_img"> <a
-												href="{{ asset('front/images/content/vp2.jpg') }}" class="venobox info"
-												data-title="PORTFOLIO TITTLE" data-gall="gall12"><i
-													class="fa fa-search"></i></a>
-										</div>
-									</figure>
-									<!-- End album -->
-								</li>
-								<li class="album-slider__item prs_vp_hover_overlay">
-									<figure class="album">
-										<div class="prs_vp_img_overlay">
-											<img src="{{ asset('front/images/content/vp3.jpg') }}" alt="vp_img"> <a
-												href="{{ asset('front/images/content/vp3.jpg') }}" class="venobox info"
-												data-title="PORTFOLIO TITTLE" data-gall="gall12"><i
-													class="fa fa-search"></i></a>
-										</div>
-									</figure>
-									<!-- End album -->
-								</li>
-								<li class="album-slider__item prs_vp_hover_overlay">
-									<figure class="album">
-										<div class="prs_vp_img_overlay">
-											<img src="{{ asset('front/images/content/vp4.jpg') }}" alt="vp_img"> <a
-												href="{{ asset('front/images/content/vp4.jpg') }}" class="venobox info"
-												data-title="PORTFOLIO TITTLE" data-gall="gall12"><i
-													class="fa fa-search"></i></a>
-										</div>
-									</figure>
-									<!-- End album -->
-								</li>
-								<li class="album-slider__item prs_vp_hover_overlay">
-									<figure class="album">
-										<div class="prs_vp_img_overlay">
-											<img src="{{ asset('front/images/content/vp5.jpg') }}" alt="vp_img"> <a
-												href="{{ asset('front/images/content/vp5.jpg') }}" class="venobox info"
-												data-title="PORTFOLIO TITTLE" data-gall="gall12"><i
-													class="fa fa-search"></i></a>
-										</div>
-									</figure>
-									<!-- End album -->
-								</li>
-								<li class="album-slider__item prs_vp_hover_overlay">
-									<figure class="album">
-										<div class="prs_vp_img_overlay">
-											<img src="{{ asset('front/images/content/vp6.jpg') }}" alt="vp_img"> <a
-												href="{{ asset('front/images/content/vp6.jpg') }}" class="venobox info"
-												data-title="PORTFOLIO TITTLE" data-gall="gall12"><i
-													class="fa fa-search"></i></a>
-										</div>
-									</figure>
-									<!-- End album -->
-								</li>
-							</ul>
-						</div>
-					</div>
-					<div class="prs_vp_center_slidebar_wrapper">
-						<div class="prs_vp_center_slider">
-							<div class="owl-carousel owl-theme">
-								<div class="item">
-									<div class="prs_vp_center_slider_img_wrapper">
-										<img src="{{ asset('front/images/content/vp7.jpg') }}" alt="vp_img">
-									</div>
-								</div>
-								<div class="item">
-									<div class="prs_vp_center_slider_img_wrapper">
-										<img src="{{ asset('front/images/content/vp7.jpg') }}" alt="vp_img">
-									</div>
-								</div>
-								<div class="item">
-									<div class="prs_vp_center_slider_img_wrapper">
-										<img src="{{ asset('front/images/content/vp7.jpg') }}" alt="vp_img">
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-					<div class="prs_vp_right_slidebar_wrapper">
-						<div class="wrap-album-slider">
-							<ul class="prs_vp_right_slider">
-								<li class="album-slider__item prs_vp_hover_overlay">
-									<figure class="album">
-										<div class="prs_vp_img_overlay">
-											<img src="{{ asset('front/images/content/vp6.jpg') }}" alt="vp_img"> <a
-												href="{{ asset('front/images/content/vp6.jpg') }}" class="venobox info"
-												data-title="PORTFOLIO TITTLE" data-gall="gall12"><i
-													class="fa fa-search"></i></a>
-										</div>
-									</figure>
-									<!-- End album -->
-								</li>
-								<li class="album-slider__item prs_vp_hover_overlay">
-									<figure class="album">
-										<div class="prs_vp_img_overlay">
-											<img src="{{ asset('front/images/content/vp5.jpg') }}" alt="vp_img"> <a
-												href="{{ asset('front/images/content/vp5.jpg') }}" class="venobox info"
-												data-title="PORTFOLIO TITTLE" data-gall="gall12"><i
-													class="fa fa-search"></i></a>
-										</div>
-									</figure>
-									<!-- End album -->
-								</li>
-								<li class="album-slider__item prs_vp_hover_overlay">
-									<figure class="album">
-										<div class="prs_vp_img_overlay">
-											<img src="{{ asset('front/images/content/vp4.jpg') }}" alt="vp_img"> <a
-												href="{{ asset('front/images/content/vp4.jpg') }}" class="venobox info"
-												data-title="PORTFOLIO TITTLE" data-gall="gall12"><i
-													class="fa fa-search"></i></a>
-										</div>
-									</figure>
-									<!-- End album -->
-								</li>
-								<li class="album-slider__item prs_vp_hover_overlay">
-									<figure class="album">
-										<div class="prs_vp_img_overlay">
-											<img src="{{ asset('front/images/content/vp3.jpg') }}" alt="vp_img"> <a
-												href="{{ asset('front/images/content/vp3.jpg') }}" class="venobox info"
-												data-title="PORTFOLIO TITTLE" data-gall="gall12"><i
-													class="fa fa-search"></i></a>
-										</div>
-									</figure>
-									<!-- End album -->
-								</li>
-								<li class="album-slider__item prs_vp_hover_overlay">
-									<figure class="album">
-										<div class="prs_vp_img_overlay">
-											<img src="{{ asset('front/images/content/vp2.jpg') }}" alt="vp_img"> <a
-												href="{{ asset('front/images/content/vp2.jpg') }}" class="venobox info"
-												data-title="PORTFOLIO TITTLE" data-gall="gall12"><i
-													class="fa fa-search"></i></a>
-										</div>
-									</figure>
-									<!-- End album -->
-								</li>
-								<li class="album-slider__item prs_vp_hover_overlay">
-									<figure class="album">
-										<div class="prs_vp_img_overlay">
-											<img src="{{ asset('front/images/content/vp1.jpg') }}" alt="vp_img"> <a
-												href="{{ asset('front/images/content/vp1.jpg') }}" class="venobox info"
-												data-title="PORTFOLIO TITTLE" data-gall="gall12"><i
-													class="fa fa-search"></i></a>
-										</div>
-									</figure>
-									<!-- End album -->
-								</li>
-							</ul>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-	<!-- prs videos&photos slider End -->
 
 	<!-- counter section start-->
 	<div class="counter_section">
@@ -273,28 +93,28 @@
 							<div class="con"> <i class="fa fa-user-o"></i>
 							</div>
 							<div class="count-description"> <span class="timer">2540</span>
-								<h5 class="con1">Sucess Movie</h5>
+								<h5 class="con1">Played Movies</h5>
 							</div>
 						</div>
 						<div class="col-lg-3 col-md-3 col-sm-6 col-xs-12 prs_count_colum2">
 							<div class="con"> <i class="fa fa-users"></i>
 							</div>
 							<div class="count-description"> <span class="timer">7325</span>
-								<h5 class="con2">Happy Clents</h5>
+								<h5 class="con2">Locations</h5>
 							</div>
 						</div>
 						<div class="col-lg-3 col-md-3 col-sm-6 col-xs-12 prs_count_colum3">
 							<div class="con"> <i class="fa fa-snapchat"></i>
 							</div>
 							<div class="count-description"> <span class="timer">1924</span>
-								<h5 class="con3">Awards</h5>
+								<h5 class="con3">Screens</h5>
 							</div>
 						</div>
 						<div class="col-lg-3 col-md-3 col-sm-6 col-xs-12 prs_count_colum4">
 							<div class="con"> <i class="fa  fa-thumbs-o-up"></i>
 							</div>
 							<div class="count-description"> <span class="timer">4275</span>
-								<h5 class="con4">Sucess Movie</h5>
+								<h5 class="con4">Seats</h5>
 							</div>
 						</div>
 					</div>
@@ -303,55 +123,6 @@
 		</section>
 	</div>
 	<!-- counter section end-->
-	<!-- prs patner slider Start -->
-	<div class="prs_patner_main_section_wrapper">
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
-					<div class="prs_heading_section_wrapper">
-						<h2>Our Patner’s</h2>
-					</div>
-				</div>
-				<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
-					<div class="prs_pn_slider_wraper">
-						<div class="owl-carousel owl-theme">
-							<div class="item">
-								<div class="prs_pn_img_wrapper">
-									<img src="{{ asset('front/images/content/p1.jpg') }}" alt="patner_img">
-								</div>
-							</div>
-							<div class="item">
-								<div class="prs_pn_img_wrapper">
-									<img src="{{ asset('front/images/content/p2.jpg') }}" alt="patner_img">
-								</div>
-							</div>
-							<div class="item">
-								<div class="prs_pn_img_wrapper">
-									<img src="{{ asset('front/images/content/p3.jpg') }}" alt="patner_img">
-								</div>
-							</div>
-							<div class="item">
-								<div class="prs_pn_img_wrapper">
-									<img src="{{ asset('front/images/content/p4.jpg') }}" alt="patner_img">
-								</div>
-							</div>
-							<div class="item">
-								<div class="prs_pn_img_wrapper">
-									<img src="{{ asset('front/images/content/p5.jpg') }}" alt="patner_img">
-								</div>
-							</div>
-							<div class="item">
-								<div class="prs_pn_img_wrapper">
-									<img src="{{ asset('front/images/content/p6.jpg') }}" alt="patner_img">
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-	<!-- prs patner slider End -->
 	<!-- prs Newsletter Wrapper Start
 	<div class="prs_newsletter_wrapper">
 		<div class="container">
@@ -371,4 +142,24 @@
 		</div>
 	</div>
          prs Newsletter Wrapper End -->
+
+	<style>
+		.prs_footer_brand_wrapper{float:left;width:100%;}
+		.prs_footer_brand_wrapper img{max-width:170px;margin-bottom:18px;}
+		.prs_footer_brand_wrapper p{font-size:14px;line-height:24px;color:rgba(255,255,255,0.57);margin-bottom:22px;}
+		.prs_footer_contact_list{list-style:none;margin:0;padding:0;float:left;width:100%;}
+		.prs_footer_contact_list li{display:flex;align-items:flex-start;gap:12px;margin-top:14px !important;float:none !important;width:100% !important;color:rgba(255,255,255,0.57);font-size:14px;line-height:22px;}
+		.prs_footer_contact_list li i{color:#f7931d;font-size:15px;margin-top:3px;flex-shrink:0;width:16px;text-align:center;}
+		.prs_footer_contact_list li a{color:rgba(255,255,255,0.57);transition:color 0.3s;}
+		.prs_footer_contact_list li a:hover{color:#f7931d;}
+		.prs_footer_social_inline{margin-top:22px;}
+		.prs_footer_social_inline a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);color:rgba(255,255,255,0.7);margin-right:8px;transition:all 0.3s;}
+		.prs_footer_social_inline a:hover{background:#f7931d;border-color:#f7931d;color:#fff;}
+		.prs_footer_social_inline svg{width:14px;height:14px;fill:currentColor;}
+	</style>
 @endsection
+
+@push('scripts')
+	<script src="{{ asset('front/js/jquery.countTo.js') }}"></script>
+	<script src="{{ asset('front/js/jquery.inview.min.js') }}"></script>
+@endpush

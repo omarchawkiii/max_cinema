@@ -16,6 +16,22 @@ Route::get('/contact', function () {
     return view('front.contact');
 })->name('contact');
 
+Route::get('/movies', function () {
+    return view('front.movies');
+})->name('movies');
+
+Route::get('/cinemas', function () {
+    return view('front.cinemas');
+})->name('cinemas');
+
+Route::get('/events', function () {
+    return view('front.events');
+})->name('events');
+
+Route::get('/news', function () {
+    return view('front.news');
+})->name('news');
+
 Route::get('/showtime', function () {
     return view('front.showtime');
 })->name('showtime');

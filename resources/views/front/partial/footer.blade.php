@@ -25,17 +25,11 @@
 					<div class="prs_footer_cont1_wrapper prs_footer_cont1_wrapper_1">
 						<h2>About</h2>
 						<ul>
-							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="#">About Us</a>
+							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="https://maxcinemas.com.my/about-us">About Us</a>
 							</li>
-							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="#">Terms And Conditions</a>
+							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="https://maxcinemas.com.my/terms-conditions">Terms and Conditions</a>
 							</li>
-							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="#">Careers</a>
-							</li>
-							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="#">Anti-Fraud Disclaimer</a>
-							</li>
-							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="#">VOX Cinemas App</a>
-							</li>
-							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="#">Responsible Disclosure Policy</a>
+							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="https://maxcinemas.com.my/privacy-policy">Privacy Policy</a>
 							</li>
 						</ul>
 					</div>
@@ -44,49 +38,37 @@
 					<div class="prs_footer_cont1_wrapper prs_footer_cont1_wrapper_3">
 						<h2>Help & Support</h2>
 						<ul>
-							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="#">Refunds</a>
+							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="https://maxcinemas.com.my/faq">FAQ</a>
 							</li>
-							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="#">Contact Us</a>
+							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="https://maxcinemas.com.my/contact-us">Contact Us</a>
 							</li>
-							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="#">FAQs</a>
-							</li>
-							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="#">Find us</a>
-							</li>
-							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="#">Health & Safety</a>
-							</li>
-							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="#">Cookie Settings</a>
-							</li>
-							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="#">Privacy Center</a>
+							<li><i class="fa fa-circle"></i> &nbsp;&nbsp;<a href="https://maxcinemas.com.my/disclaimer">Disclaimer</a>
 							</li>
 						</ul>
 					</div>
 				</div>
 				<div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
 					<div class="prs_footer_cont1_wrapper prs_footer_cont1_wrapper_4">
-						<h2>Contact</h2>
+						<h2>Corporate Office</h2>
 						<ul class="prs_footer_contact_list">
-							<li><i class="fa fa-map-marker"></i> <span>123 Cinema Street, 00000 City, Country</span></li>
-							<li><i class="fa fa-phone"></i> <a href="tel:+0000000000">+000 000 0000</a></li>
-							<li><i class="fa fa-envelope"></i> <a href="mailto:contact@maxcinema.com">contact@maxcinema.com</a></li>
-							<li><i class="fa fa-clock-o"></i> <span>Open every day: 10:00 AM - 11:00 PM</span></li>
+							<li><i class="fa fa-building"></i> <span>Max Cinemas Sdn Bhd (1319308-A)</span></li>
+							<li><i class="fa fa-map-marker"></i> <span>No. 17, Jalan Puteri 7/15, Bandar Puteri, 47100 Puchong, Selangor, Malaysia.</span></li>
+							<li><i class="fa fa-phone"></i> <a href="tel:+60380664263">603-8066 4263</a></li>
+							<li><i class="fa fa-envelope"></i> <a href="mailto:customercare@maxcinemas.com.my">customercare@maxcinemas.com.my</a></li>
 						</ul>
-						<div class="prs_footer_social_inline">
-							<a href="#"><i class="fa fa-facebook"></i></a>
-							<a href="#"><i class="fa fa-instagram"></i></a>
-							<a href="#"><i class="fa fa-youtube-play"></i></a>
-						</div>
+
 					</div>
 				</div>
 			</div>
 		</div>
 	</div>
 	<div class="prs_bottom_footer_wrapper"> <a href="javascript:" id="return-to-top"><i
-				class="flaticon-play-button"></i></a>
+				class="fa fa-play"></i></a>
 		<div class="container">
 			<div class="row">
 				<div class="col-lg-6 col-md-6 col-sm-8 col-xs-12">
 					<div class="prs_bottom_footer_cont_wrapper">
-						<p>© 2026 MaxCinemas. All Rights Reserved.</p>
+						<p>© 2026 Max Cinemas Sdn Bhd (1319308-A). All Rights Reserved.</p>
 					</div>
 				</div>
 				<div class="col-lg-6 col-md-6 col-sm-4 col-xs-12">

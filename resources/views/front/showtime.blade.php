@@ -3,7 +3,8 @@
 @section('title', 'Showtime')
 
 @section('content')
-	<!-- prs title wrapper Start -->
+
+		<!-- prs title wrapper Start -->
 	<style>
 		.prs_title_main_sec_wrapper{ background:linear-gradient(120deg, red, #f7931d, #932990) !important; }
 		.st_calender_tabs{ background:#fff; border-radius:16px; padding:10px; box-shadow:0 10px 30px rgba(0,0,0,0.08); margin-bottom:10px; width:100%; }
@@ -54,6 +55,27 @@
 		</div>
 	</div>
 	<!-- prs title wrapper End -->
+	<!-- st cinema selector Start -->
+	<style>
+		.st_cinema_select_wrapper{ background:#fff; border-radius:16px; padding:18px 20px; box-shadow:0 10px 30px rgba(0,0,0,0.08); margin:24px 0 16px; display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+		.st_cinema_select_wrapper label{ font-size:13px; font-weight:800; color:#333; text-transform:uppercase; letter-spacing:0.4px; margin:0; display:flex; align-items:center; gap:6px; }
+		.st_cinema_select_wrapper label i{ color:#f7931d; }
+		.st_cinema_select_wrapper select{ flex:1; min-width:220px; height:46px; border:1.5px solid #eee; border-radius:10px; padding:0 40px 0 16px; font-size:14px; font-weight:700; color:#333; background:#fff; -webkit-appearance:none; -moz-appearance:none; appearance:none; background-image:url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='14' height='14'%3E%3Cpath fill='%23999' d='M7 10l5 5 5-5z'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 16px center; transition:border-color 0.3s; }
+		.st_cinema_select_wrapper select:focus{ outline:none; border-color:#f7931d; }
+		.st_cinema_select_note{ font-size:12px; color:#999; width:100%; }
+	</style>
+	<div class="container">
+		<div class="st_cinema_select_wrapper">
+			<label for="stCinemaSelect"><i class="fa fa-map-marker"></i> Cinema</label>
+			<select id="stCinemaSelect">
+				<option value="lahad-datu" selected>MAX Cinemas Lahad Datu</option>
+				<option value="kota-kinabalu" disabled>MAX Cinemas Kota Kinabalu — Coming Soon</option>
+				<option value="sungai-buloh" disabled>MAX Cinemas Sungai Buloh — Coming Soon</option>
+			</select>
+			<span class="st_cinema_select_note">More outlets are opening in 2027 — they'll appear here and become selectable as soon as each one is live.</span>
+		</div>
+	</div>
+	<!-- st cinema selector End -->
 	<!-- prs video top Start -->
 	<div class="prs_booking_main_div_section_wrapper">
 
@@ -108,33 +130,13 @@
 															<small>English, Hindi, Tamil</small>
 														</div>
 														<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">10:00 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">10:00 PM</a>
 															</li>
 														</ul>
 													</div>
@@ -149,26 +151,11 @@
 															<small>English, Hindi</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
 													</div>
@@ -183,30 +170,14 @@
 															<small>English, Tamil, Telugu</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
-														<p class="asc_bottom_pera">Cancellation Available</p>
-													</div>
+</div>
 												</div>
 												<div class="st_calender_row_cont st_calender_row_cont2 float_left">
 													<div class="st_calender_asc">
@@ -218,12 +189,7 @@
 															<small>English, Hindi, Malayalam</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
 														</ul>
 													</div>
@@ -238,26 +204,11 @@
 															<small>English, Punjabi</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
 													</div>
@@ -272,30 +223,14 @@
 															<small>English, Hindi, Kannada</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
-														<p class="asc_bottom_pera">Cancellation Available</p>
-													</div>
+</div>
 												</div>
 												<div class="st_calender_row_cont st_calender_row_cont2 float_left">
 													<div class="st_calender_asc">
@@ -307,30 +242,14 @@
 															<small>English, Tamil</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
-														<p class="asc_bottom_pera">Cancellation Available</p>
-													</div>
+</div>
 												</div>
 												<div class="st_calender_row_cont st_calender_row_cont2 float_left">
 													<div class="st_calender_asc">
@@ -342,32 +261,16 @@
 															<small>English, Hindi, Bengali</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
 													</div>
 												</div>
-												<div
-													class="st_calender_row_cont st_calender_row_cont2 st_calender_row_cont_last float_left">
+												<div class="st_calender_row_cont st_calender_row_cont2 st_calender_row_cont_last float_left">
 													<div class="st_calender_asc">
 														<img class="st_calen_movie_poster" src="{{ asset('front/images/content/up1.jpg') }}" alt="movie_img">
 														</div>
@@ -377,30 +280,14 @@
 															<small>English, Hindi, Tamil</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
-														<p class="asc_bottom_pera">Cancellation Available</p>
-													</div>
+</div>
 												</div>
 											</div>
 										</div>
@@ -416,33 +303,13 @@
 															<small>English, Hindi</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">10:00 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">10:00 PM</a>
 															</li>
 														</ul>
 													</div>
@@ -457,26 +324,11 @@
 															<small>English, Tamil, Telugu</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
 													</div>
@@ -491,30 +343,14 @@
 															<small>English, Hindi, Malayalam</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
-														<p class="asc_bottom_pera">Cancellation Available</p>
-													</div>
+</div>
 												</div>
 												<div class="st_calender_row_cont st_calender_row_cont2 float_left">
 													<div class="st_calender_asc">
@@ -526,12 +362,7 @@
 															<small>English, Punjabi</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
 														</ul>
 													</div>
@@ -546,32 +377,16 @@
 															<small>English, Hindi, Kannada</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="#">06:30 PM</a>
+															<li> <a href="#">06:30 PM</a>
 															</li>
 														</ul>
 													</div>
 												</div>
-												<div
-													class="st_calender_row_cont st_calender_row_cont2 st_calender_row_cont_last float_left">
+												<div class="st_calender_row_cont st_calender_row_cont2 st_calender_row_cont_last float_left">
 													<div class="st_calender_asc">
 														<img class="st_calen_movie_poster" src="{{ asset('front/images/content/up7.jpg') }}" alt="movie_img">
 														</div>
@@ -581,30 +396,14 @@
 															<small>English, Tamil</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
-														<p class="asc_bottom_pera">Cancellation Available</p>
-													</div>
+</div>
 												</div>
 											</div>
 										</div>
@@ -620,33 +419,13 @@
 															<small>English, Hindi, Bengali</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">10:00 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">10:00 PM</a>
 															</li>
 														</ul>
 													</div>
@@ -661,26 +440,11 @@
 															<small>English, Hindi, Tamil</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
 													</div>
@@ -695,33 +459,16 @@
 															<small>English, Hindi</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
-														<p class="asc_bottom_pera">Cancellation Available</p>
-													</div>
+</div>
 												</div>
-												<div
-													class="st_calender_row_cont st_calender_row_cont2 st_calender_row_cont_last float_left">
+												<div class="st_calender_row_cont st_calender_row_cont2 st_calender_row_cont_last float_left">
 													<div class="st_calender_asc">
 														<img class="st_calen_movie_poster" src="{{ asset('front/images/content/up3.jpg') }}" alt="movie_img">
 														</div>
@@ -731,30 +478,14 @@
 															<small>English, Tamil, Telugu</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
-														<p class="asc_bottom_pera">Cancellation Available</p>
-													</div>
+</div>
 												</div>
 											</div>
 										</div>
@@ -770,33 +501,13 @@
 															<small>English, Hindi, Malayalam</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">10:00 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">10:00 PM</a>
 															</li>
 														</ul>
 													</div>
@@ -811,26 +522,11 @@
 															<small>English, Punjabi</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
 													</div>
@@ -845,30 +541,14 @@
 															<small>English, Hindi, Kannada</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
-														<p class="asc_bottom_pera">Cancellation Available</p>
-													</div>
+</div>
 												</div>
 												<div class="st_calender_row_cont st_calender_row_cont2 float_left">
 													<div class="st_calender_asc">
@@ -880,12 +560,7 @@
 															<small>English, Tamil</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
 														</ul>
 													</div>
@@ -900,26 +575,11 @@
 															<small>English, Hindi, Bengali</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
 													</div>
@@ -934,30 +594,14 @@
 															<small>English, Hindi, Tamil</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
-														<p class="asc_bottom_pera">Cancellation Available</p>
-													</div>
+</div>
 												</div>
 												<div class="st_calender_row_cont st_calender_row_cont2 float_left">
 													<div class="st_calender_asc">
@@ -969,30 +613,14 @@
 															<small>English, Hindi</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
-														<p class="asc_bottom_pera">Cancellation Available</p>
-													</div>
+</div>
 												</div>
 												<div class="st_calender_row_cont st_calender_row_cont2 float_left">
 													<div class="st_calender_asc">
@@ -1004,32 +632,16 @@
 															<small>English, Tamil, Telugu</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
 													</div>
 												</div>
-												<div
-													class="st_calender_row_cont st_calender_row_cont2 st_calender_row_cont_last float_left">
+												<div class="st_calender_row_cont st_calender_row_cont2 st_calender_row_cont_last float_left">
 													<div class="st_calender_asc">
 														<img class="st_calen_movie_poster" src="{{ asset('front/images/content/up4.jpg') }}" alt="movie_img">
 														</div>
@@ -1039,30 +651,14 @@
 															<small>English, Hindi, Malayalam</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="#">06:30 PM</a>
+															<li> <a href="#">06:30 PM</a>
 															</li>
 														</ul>
-														<p class="asc_bottom_pera">Cancellation Available</p>
-													</div>
+</div>
 												</div>
 											</div>
 										</div>
@@ -1078,39 +674,18 @@
 															<small>English, Punjabi</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">10:00 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">10:00 PM</a>
 															</li>
 														</ul>
 													</div>
 												</div>
-												<div
-													class="st_calender_row_cont st_calender_row_cont2 st_calender_row_cont_last float_left">
+												<div class="st_calender_row_cont st_calender_row_cont2 st_calender_row_cont_last float_left">
 													<div class="st_calender_asc">
 														<img class="st_calen_movie_poster" src="{{ asset('front/images/content/up6.jpg') }}" alt="movie_img">
 														</div>
@@ -1120,30 +695,14 @@
 															<small>English, Hindi, Kannada</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
-														<p class="asc_bottom_pera">Cancellation Available</p>
-													</div>
+</div>
 												</div>
 											</div>
 										</div>
@@ -1159,39 +718,18 @@
 															<small>English, Tamil</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">10:00 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">10:00 PM</a>
 															</li>
 														</ul>
 													</div>
 												</div>
-												<div
-													class="st_calender_row_cont st_calender_row_cont2 st_calender_row_cont_last float_left">
+												<div class="st_calender_row_cont st_calender_row_cont2 st_calender_row_cont_last float_left">
 													<div class="st_calender_asc">
 														<img class="st_calen_movie_poster" src="{{ asset('front/images/content/up8.jpg') }}" alt="movie_img">
 														</div>
@@ -1201,30 +739,14 @@
 															<small>English, Hindi, Bengali</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
-														<p class="asc_bottom_pera">Cancellation Available</p>
-													</div>
+</div>
 												</div>
 											</div>
 										</div>
@@ -1240,39 +762,18 @@
 															<small>English, Hindi, Tamil</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">10:00 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">10:00 PM</a>
 															</li>
 														</ul>
 													</div>
 												</div>
-												<div
-													class="st_calender_row_cont st_calender_row_cont2 st_calender_row_cont_last float_left">
+												<div class="st_calender_row_cont st_calender_row_cont2 st_calender_row_cont_last float_left">
 													<div class="st_calender_asc">
 														<img class="st_calen_movie_poster" src="{{ asset('front/images/content/up2.jpg') }}" alt="movie_img">
 														</div>
@@ -1282,30 +783,14 @@
 															<small>English, Hindi</small>
 														</div>
 													<ul>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">11:30 AM</a>
+															<li> <a href="{{ route('seat-booking') }}">11:30 AM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">02:45 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">02:45 PM</a>
 															</li>
-															<li> <span>
-																	<h4>Rs.160.00</h4>
-																	<p class="asc_pera1">Executive</p>
-																	<p class="asc_pera2">Filling Fast</p>
-																</span>
-																<a href="{{ route('seat-booking') }}">06:30 PM</a>
+															<li> <a href="{{ route('seat-booking') }}">06:30 PM</a>
 															</li>
 														</ul>
-														<p class="asc_bottom_pera">Cancellation Available</p>
-													</div>
+</div>
 												</div>
 											</div>
 										</div>
